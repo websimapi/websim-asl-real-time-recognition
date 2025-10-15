@@ -1,4 +1,4 @@
-import FP from 'fingerpose';
+import * as FP from 'fingerpose';
 
 const { Finger, FingerCurl, FingerDirection, GestureDescription } = FP;
 
@@ -66,4 +66,3 @@ for(let finger of [Finger.Ring, Finger.Pinky, Finger.Thumb]) {
 export const gestures = [
     aGesture, bGesture, cGesture, dGesture, eGesture, vGesture
 ];
-
