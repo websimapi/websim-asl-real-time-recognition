@@ -1,6 +1,6 @@
 import * as FP from 'fingerpose';
 
-const { Finger, FingerCurl, FingerDirection, GestureDescription } = FP;
+const { Finger, FingerCurl, FingerDirection, GestureDescription } = FP.default;
 
 // ASL 'A'
 const aGesture = new GestureDescription('A');
