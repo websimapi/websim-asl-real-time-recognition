@@ -2,7 +2,7 @@ import { Camera } from './camera.js';
 import { HandDetector } from './hand-detector.js';
 import { Renderer } from './renderer.js';
 import { gestures } from './gestures.js';
-import FP from 'fingerpose';
+import * as FP from 'fingerpose';
 
 const videoElement = document.getElementById('video');
 const canvasElement = document.getElementById('canvas');

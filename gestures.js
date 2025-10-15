@@ -1,4 +1,4 @@
-import FP from 'fingerpose';
+import * as FP from 'fingerpose';
 
 const { Finger, FingerCurl, FingerDirection, GestureDescription } = FP;
 
