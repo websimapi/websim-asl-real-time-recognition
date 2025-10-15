@@ -14,7 +14,7 @@ async function main() {
     const handDetector = new HandDetector();
     const renderer = new Renderer(canvasElement, gestureOutputElement);
     
-    const gestureEstimator = new FP.default.GestureEstimator(gestures);
+    const gestureEstimator = new FP.GestureEstimator(gestures);
 
     try {
         await camera.init();
